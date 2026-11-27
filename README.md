@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # National Land Acquisition & Management System
 
 An Odisha-focused academic prototype for digital monitoring and decision support across illustrative land-acquisition workflows. Use synthetic demonstration records only. This repository does not connect to government identity, land-record, cadastral, payment, or other government systems; its workflow defaults are not legal guidance.
@@ -116,6 +115,4 @@ Mongo integration tests are opt-in and destructive to a specifically named dispo
 - Demo compensation records do not show verified payments.
 - District/state/project-level data scopes, full audit-event coverage, external object storage, malware scanning, shared distributed limits, backup automation, and a complete browser-driven E2E suite remain future work.
 - Detailed limitations are maintained in [security/readiness](docs/SECURITY.md), [database](docs/DATABASE.md), and [AI model documentation](docs/AI_MODEL.md).
-=======
-# Digitalization-land-acquisition-
->>>>>>> 8508b87c1c115276b1c5fd8ba3048d92a88320ec
+
